@@ -147,4 +147,10 @@ Temporary Items
 # iCloud generated files
 *.icloud
 
+### auto-click ###
+/auto-click
+/config.yaml
+/config.example.yaml
+
+
 # End of https://www.toptal.com/developers/gitignore/api/goland,macos
